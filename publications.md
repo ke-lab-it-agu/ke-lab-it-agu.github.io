@@ -32,6 +32,7 @@ sidebar:
 - 浅野歴，谷津元樹，森田武史：キャプション及び物体認識ラベルを用いた描画内容に即した駄洒落文の選択手法，画像ラボ，Vol.34，No.3，pp.59-65，[雑誌入手先](https://www.nikko-pb.co.jp/products/detail.php?product_id=5491) (2023.3).
 
 ## 国際学会発表
+- Takanori Ugai, Takeshi Morita: Adaptive Semantic-Causal Graph Integration for Robust Knowledge Graph RAG, International Workshop on Knowledge Graph Engineering in the Era of Large Language Models (KGE-LLM 2026), [Paper](https://ceur-ws.org/Vol-4316/kge-full-1.pdf) (2026.11) <!-- 2026/11/20 -->
 - Taichi Hosokawa, Sudesna Chakraborty, Takeshi Morita: RDFS-LLM-Bench: A Benchmark for Evaluating RDF Schema Inference in LLMs, The Semantic Web – ISWC 2026, Lecture Notes in Computer Science, vol 17128, pp. 221--239, DOI: [10.1007/978-3-032-42029-9_12](https://doi.org/10.1007/978-3-032-42029-9_12) (2026.10) <!-- 2026/10/28 -->
 - Takanori Ugai, Takeshi Morita: Reasoning over Hybrid Graphs: Adaptive Causal Path Discovery for Reliable Knowledge Graph RAG, Posters and Demos of the 25th International Semantic Web Conference (ISWC-C 2026) (2026.10) <!-- 2026/10/27 -->
 - Sato, Y., Morita, T., & Chakraborty, S. "Language model sensitivity to narrative content and individual patterns in predicting BOLD signal". Aperture Neuro. (2026, June 23). OHBM 2026 Annual Meeting Abstract Book. Organization for Human Brain Mapping (OHBM), Bordeaux, France. [10.5281/zenodo.20817576](https://doi.org/10.5281/zenodo.20817576)
