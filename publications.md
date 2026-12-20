@@ -6,6 +6,7 @@ sidebar:
 ---
 
 ## 受賞
+- [第22回 情報システム学会 全国大会・研究発表大会 優秀ポスター賞](https://www.issj.net/conf/issj2026/)，「大規模言語モデルによる役割分類を用いた判決・裁決文の抽出型要約生成」[P028]，岡野航希，森田武史.
 - [2026年度(第40回)人工知能学会全国大会優秀賞（ポスターセッション発表部門）](https://www.ai-gakkai.or.jp/about/award/jsai_award-conf/#CONFERENCE)，「裁決文を対象とした大規模言語モデルの埋め込み表現に基づくセマンティック検索システム」[5Yin-A-17]，山岸竜也，森田武史.  
   山岸竜也，穴口史将，森田武史：裁決文を対象とした大規模言語モデルの埋め込み表現に基づくセマンティック検索システム，2026年度人工知能学会全国大会（第40回），5Yin-A-17，DOI: [10.11517/pjsai.JSAI2026.0_5YinA17](https://doi.org/10.11517/pjsai.JSAI2026.0_5YinA17) (2026.6)．の発表に対して授与された賞．
 - [2025年度人工知能学会研究会優秀賞](https://www.ai-gakkai.or.jp/about/award/jsai_award-sig/)  
@@ -52,6 +53,7 @@ sidebar:
 - Alan Schalkwijk, Motoki Yatsu, Takeshi Morita: Development of an Interactive Navigation System based on Household Ontology and Commonsense reasoning, The 1st International Workshop on Knowledge Graph Reasoning for Explainable Artificial Intelligence (KGR4XAI), [Paper](https://kgr4xai.ikgrc.org/2021/papers/KGR4XAI_2021_paper_2_cr.pdf) (2021.12). <!-- 2021/12/6 -->
 
 ## 国内学会発表
+- 岡野航希，森田武史：大規模言語モデルによる役割分類を用いた判決・裁決文の抽出型要約生成，第22回 情報システム学会 全国大会・研究発表大会，P028 (2026.11). <!-- 2026/11/28 -->
 - 鵜飼孝典，森田武史，濱崎雅弘：ナレッジグラフ品質のGraph-Based RAGの検索性能への影響，人工知能学会第二種研究会 第69回セマンティックウェブとオントロジー研究会，SIG-SWO-069-06，DOI：[10.11517/jsaisigtwo.2026.SWO-069_06](https://doi.org/10.11517/jsaisigtwo.2026.SWO-069_06) (2026.3)．<!-- 2026/9/16 -->
 - 下間宇晟，チャクラボルティ シュデシナ，森田武史，太田葵，浅田真生，江上周作，鵜飼孝典，濱崎雅弘：欲求指向知識とRAGを用いた対話ナビゲーションシステムのためのプロンプト圧縮手法，2026年度人工知能学会全国大会（第40回），5G3-OS-37b-03，DOI: [10.11517/pjsai.JSAI2026.0_5G3OS37b03](https://doi.org/10.11517/pjsai.JSAI2026.0_5G3OS37b03) (2026.6)．<!-- 2026/6/12 -->
 - 細川泰智，チャクラボルティ シュデシナ，森田武史：RDFS-LLM-Bench: 大規模言語モデルによるRDFスキーマ推論の多段階評価ベンチマークの提案，2026年度人工知能学会全国大会（第40回），5G3-OS-37b-02，DOI: [10.11517/pjsai.JSAI2026.0_5G3OS37b02](https://doi.org/10.11517/pjsai.JSAI2026.0_5G3OS37b02) (2026.6)．<!-- 2026/6/12 -->
